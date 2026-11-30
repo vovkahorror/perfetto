@@ -59,6 +59,7 @@ export default {
             {
                 'android': {
                     'enableProguardInReleaseBuilds': true,
+                    'enableShrinkResourcesInReleaseBuilds': true,
                     'allowBackup': false,
                     ...(IS_WINDOWS ? {'cmakeVersion': '3.31.6'} : {})
                 }
