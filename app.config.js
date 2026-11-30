@@ -6,7 +6,7 @@ const IS_WINDOWS = process.platform === 'win32';
 export default {
     'name': IS_DEV ? 'Perfetto Dev' : 'Perfetto',
     'slug': 'perfetto',
-    'version': '1.5.0',
+    'version': '1.5.1',
     'orientation': 'portrait',
     'icon': './assets/icon.png',
     'userInterfaceStyle': 'light',
@@ -31,7 +31,7 @@ export default {
             'android.permission.ACCESS_NETWORK_STATE'
         ],
         'package': IS_DEV ? 'com.vovkahorror.perfetto.dev' : 'com.vovkahorror.perfetto',
-        'versionCode': 10
+        'versionCode': 11
     },
     'web': {
         'favicon': './assets/favicon.png'
